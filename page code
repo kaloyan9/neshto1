@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>What We Do - Promimpresa</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <section class="container py-5 fade-in">
+        <div class="row align-items-center">
+            <div class="col-lg-6 mb-4">
+                <h1 class="display-4 fw-bold mb-3 neon-text">
+                    What We Do
+                </h1>
+                <p class="lead">
+                    At <strong><i>Promimpresa</i></strong>, we believe that signing important documents
+                    should be simple, secure, and stress-free.
+                    Our digital signature platform empowers companies and teams to
+                    send, sign, and store documents with ease - from anywhere.
+                </p>
+                <p>
+                    We combine modern encryption, a clean user experience, and
+                    powerful workflow automation to remove the pain from paperwork.
+                    No printing. No scanning. No delays.
+                </p>
+                <p>
+                    Our mission is to create a seamless digital environment where
+                    businesses can focus on what truly matters - <b> their people </b> and
+                    <b> their work </b>, not their paperwork.
+                </p>
+            </div>
+            <div class="col-lg-6 text-center">
+                <div class="floating-card p-5 rounded-4">
+                    <img src="https://www.promimpresa.eu/wp-content/uploads/2024/03/logo_euprojects_proposta_ok.png"
+                         alt="Digital Signature Icon"
+                         class="img-fluid floating-icon">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="container py-5 fade-in-delay">
+        <div class="row text-center gy-4">
+            <h2 class="mb-5 neon-text">Our Values</h2>
+            <div class="col-md-4">
+                <div class="value-card p-4 rounded-4">
+                    <h4 class="fw-bold">Security First</h4>
+                    <p>We protect every document with modern encryption and secure workflows.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="value-card p-4 rounded-4">
+                    <h4 class="fw-bold">Simplicity</h4>
+                    <p>Our platform is built to be intuitive, smooth, and fast for everyone.</p>
+                </div>
+            </div>
+            <div class="col-md-4">
+                <div class="value-card p-4 rounded-4">
+                    <h4 class="fw-bold">Trust</h4>
+                    <p>We ensure signatures are verified, traceable, and legally valid.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+</body>
+<style>
+    body {
+        background: rgb(13, 17, 18);
+        color: rgb(255, 255, 235);
+        font-family: "Inter", sans-serif;
+    }
+
+    .fade-in {
+        opacity: 0;
+        animation: fade 1.2s ease forwards;
+    }
+
+    .fade-in-delay {
+        opacity: 0;
+        animation: fade 1.6s ease forwards;
+    }
+
+    @keyframes fade {
+        from {
+            opacity: 0;
+            transform: translateY(25px);
+        }
+
+        to {
+            opacity: 1;
+            transform: translateY(0);
+        }
+    }
+
+    .neon-text {
+        text-shadow: 0 0 10px rgba(255,255,235,0.6), 0 0 20px rgba(255,255,235,0.3);
+    }
+
+    .floating-card {
+        background: rgba(255,255,235,0.05);
+        border: 1px solid rgba(255,255,235,0.1);
+        backdrop-filter: blur(6px);
+        box-shadow: 0 0 20px rgba(255,255,235,0.02);
+        transition: transform 0.4s ease;
+    }
+
+        .floating-card:hover {
+            transform: translateY(-10px);
+        }
+
+    .floating-icon {
+        width: 60%;
+        animation: float 5s ease-in-out infinite;
+        filter: drop-shadow(0 0 10px rgba(255,255,235,0.3));
+    }
+
+    @keyframes float {
+        0%,100% {
+            transform: translateY(0);
+        }
+
+        50% {
+            transform: translateY(-15px);
+        }
+    }
+
+    .value-card {
+        background: rgba(255,255,235,0.08);
+        border: 1px solid rgba(255,255,235,0.15);
+        transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+        .value-card:hover {
+            transform: translateY(-10px);
+            box-shadow: 0 0 25px rgba(255,255,235,0.2);
+        }
+</style>
+</html>
